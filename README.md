@@ -51,7 +51,7 @@ From Myanmar to Japan, my journey in technology has been driven by curiosity and
 <strong>Inventory Management Web System</strong>
 <p>Independent project inspired by real convenience-store inventory challenges. Stock monitoring, product management, CSV sales import and role-based access.</p>
 <p><code>Java</code> <code>Servlet</code> <code>JSP</code> <code>MariaDB</code></p>
-<a href="https://github.com/Thura2021/StoreLink"><img src="https://img.shields.io/badge/View%20repository-087EA4?style=flat-square&logo=github&logoColor=white" alt="View StoreLink repository" /></a>
+<a href="https://github.com/thurahlaingko/StoreLink"><img src="https://img.shields.io/badge/View%20repository-087EA4?style=flat-square&logo=github&logoColor=white" alt="View StoreLink repository" /></a>
 </td></tr>
 <tr><td>
 <img src="https://img.shields.io/badge/AI%20%26%20Vision-7953B7?style=for-the-badge" alt="AI and Vision" />
