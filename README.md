@@ -1,52 +1,73 @@
 # Hi, I'm Thura Hlaing Ko 👋
 
-IT student at HAL Osaka, currently studying software development and IT infrastructure.
+**IT Student at HAL Osaka · Java & Web Systems Development · Former IT Support Assistant**
 
-I enjoy building practical systems and learning new technologies through hands-on projects.  
-Currently seeking opportunities as a Software Engineer, Programmer, or Infrastructure Engineer in Japan.
+Based in Osaka, Japan. I enjoy building practical systems that connect software, data and everyday life. My goal is to grow as a software, systems or infrastructure engineer in Japan.
 
-## 🛠 Skills
+[**IT Portfolio**](https://thurahlaingko.art.blog/) · [About me](https://thurahlaingko.art.blog/about/) · [LinkedIn](https://www.linkedin.com/in/thura-hlaing-ko-b9a09a183/)
 
-- Java / Servlet / JSP
-- MariaDB / MySQL / SQL
-- HTML / CSS / JavaScript
-- Linux
-- Unity / C#
-- Git / GitHub
+---
 
-## 🚀 Projects
+## About me
 
-### StoreLink
-Inventory Management Web System developed based on my experience working in retail.
+- 🎓 HAL Osaka — Information Processing / Web Systems Development, expected graduation in March 2027
+- 🌏 Myanmar → Japan
+- 💼 3.5 years of IT support experience at Living9 Co., Ltd. (January 2019 – June 2022)
+- ☁️ Participated in an ERP migration from Windows Server to a cloud-based environment, including data preparation and validation with Excel macros
+- 🇯🇵 JLPT N2 (December 2025)
 
-**Technologies:** Java, Servlet, JSP, MariaDB
+## Technical skills
 
-Main features:
-- Inventory management
-- Product management
-- Database integration
-- Web-based interface
+| Area | Technologies |
+| --- | --- |
+| Backend | Java, Servlet, JSP, JDBC |
+| Frontend | HTML, CSS, JavaScript |
+| Database | SQL, MariaDB, MySQL |
+| Infrastructure | Linux, Windows Server, networking |
+| Tools & other technologies | Python, OpenCV, Unity, C#, Git, GitHub, Android Studio |
 
-### LiveForge
-An interactive Unity project designed for live-streaming environments.
+## Selected projects
 
-The project explores real-time character control, animations, camera effects, and interactive viewer-driven events.
+### [StoreLink](https://github.com/Thura2021/StoreLink) — Inventory management system
+An independently developed web application inspired by real inventory management challenges in convenience stores.
 
-**Technologies:** Unity, C#
+**Java · Servlet · JSP · MariaDB**
 
-## 🎓 Education
+Product and stock management, category and shelf organization, CSV sales import, stock monitoring and role-based access.
 
-**HAL Osaka**  
-Department of Information Processing / IT  
-Expected graduation: March 2027
+### NetEye — AI visual assistance
+A prototype exploring camera-based visual recognition and voice guidance.
 
-## 📚 Currently Learning
+### SmartAttend — AI-assisted attendance
+A system exploring facial recognition, configurable attendance check-in times and reporting tools for teachers.
 
-- Java Web Development
-- Network & Server Infrastructure
-- Cloud Technologies
-- Software Engineering
+**Python · OpenCV · Java**
 
-## 🎯 Career Goal
+### NEXUS — Graduation team project
+An AI life-support interface concept. I work in a 10-person team and am responsible for Unity-based 3D interface development.
 
-My goal is to become an engineer who can build and support reliable systems while continuously improving my technical skills.
+**Unity · 3D UI · Team development**
+
+### LiveForge — Interactive Unity project
+Explores real-time character control, animations, camera effects and viewer-driven events in live-streaming environments.
+
+**Unity · C#**
+
+Explore my [IT portfolio](https://thurahlaingko.art.blog/) for more project information.
+
+## Awards & recognition
+
+| Award | Institution / Event | Date |
+| --- | --- | --- |
+| 🏅 Technical Excellence Award (技術力賞) | HAL Osaka — Web Design Competition | October 2025 |
+| 🏅 Motivation Award (意欲賞) | HAL Osaka — HAL EVENT WEEK | March 2026 |
+
+## 日本語プロフィール
+
+トゥヤー ラィンコと申します。HAL大阪の情報処理学科でWebシステム開発を学んでいます（2027年3月卒業予定）。ミャンマーで3年半のITサポート経験があり、ERPシステムのクラウド移行にも参加しました。Java、データベース、チーム開発の経験を活かし、日本でシステムエンジニアとして成長したいと考えています。JLPT N2取得。
+
+## Let's connect
+
+I am interested in April 2027 new-graduate opportunities in Japan, particularly software development, system engineering and infrastructure.
+
+[Contact me](https://thurahlaingko.art.blog/contact/) · [LinkedIn](https://www.linkedin.com/in/thura-hlaing-ko-b9a09a183/) · [Portfolio](https://thurahlaingko.art.blog/)
