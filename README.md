@@ -10,7 +10,8 @@
   <p><a href="#about">About</a> · <a href="#tech-stack">Skills</a> · <a href="#projects">Projects</a> · <a href="#awards">Awards</a></p>
 </div>
 
-## About
+<a name="about"></a>
+<p><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:123C75,100:237BC3&height=68&text=About&fontSize=27&fontColor=FFFFFF&fontAlignY=55" alt="About" /></p>
 
 From Myanmar to Japan, my journey in technology has been driven by curiosity and a desire to solve real-world problems.
 
@@ -20,13 +21,13 @@ From Myanmar to Japan, my journey in technology has been driven by curiosity and
   <img src="https://img.shields.io/badge/Graduation-March%202027-087EA4?style=flat-square" alt="Graduation March 2027" />
 </div>
 
-> **HAL Osaka | Information Processing**  
-> Web systems development · Expected graduation: March 2027
+<table width="100%">
+<tr><td><img src="https://img.shields.io/badge/Education-237BC3?style=for-the-badge" alt="Education" /><h3>HAL Osaka | Information Processing</h3><p>Web systems development · Expected graduation: March 2027</p></td></tr>
+<tr><td><img src="https://img.shields.io/badge/Work%20experience-123C75?style=for-the-badge" alt="Work experience" /><h3>Living9 Co., Ltd. | IT Support Assistant</h3><p>January 2019 – June 2022 · Participated in an ERP migration from Windows Server to a cloud-based environment, including data preparation and validation with Excel macros.</p></td></tr>
+</table>
 
-> **Living9 Co., Ltd. | IT Support Assistant**  
-> January 2019 – June 2022 · Participated in an ERP migration from Windows Server to a cloud-based environment, including data preparation and validation with Excel macros.
-
-## Tech stack
+<a name="tech-stack"></a>
+<p><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:116149,100:209B71&height=68&text=Tech%20stack&fontSize=27&fontColor=FFFFFF&fontAlignY=55" alt="Tech stack" /></p>
 
 **Web & backend**
 
@@ -40,10 +41,12 @@ From Myanmar to Japan, my journey in technology has been driven by curiosity and
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-24292F?style=flat-square&logo=unity&logoColor=white) ![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=black)
 
-## Projects
+<a name="projects"></a>
+<p><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:442781,100:8059C5&height=68&text=Selected%20projects&fontSize=27&fontColor=FFFFFF&fontAlignY=55" alt="Selected projects" /></p>
 
 <table width="100%">
 <tr><td>
+<img src="https://img.shields.io/badge/Web%20system-1769A6?style=for-the-badge" alt="Web system" />
 <h3>📦 StoreLink</h3>
 <strong>Inventory Management Web System</strong>
 <p>Independent project inspired by real convenience-store inventory challenges. Stock monitoring, product management, CSV sales import and role-based access.</p>
@@ -51,24 +54,28 @@ From Myanmar to Japan, my journey in technology has been driven by curiosity and
 <a href="https://github.com/Thura2021/StoreLink"><img src="https://img.shields.io/badge/View%20repository-087EA4?style=flat-square&logo=github&logoColor=white" alt="View StoreLink repository" /></a>
 </td></tr>
 <tr><td>
+<img src="https://img.shields.io/badge/AI%20%26%20Vision-7953B7?style=for-the-badge" alt="AI and Vision" />
 <h3>👁️ NetEye</h3>
 <strong>AI Visual Assistance</strong>
 <p>Prototype exploring camera-based visual recognition and voice guidance.</p>
 <p><code>AI</code> <code>Computer vision</code></p>
 </td></tr>
 <tr><td>
+<img src="https://img.shields.io/badge/AI%20%26%20Education-13816E?style=for-the-badge" alt="AI and Education" />
 <h3>🎓 SmartAttend</h3>
 <strong>AI-assisted Attendance</strong>
 <p>Facial recognition, configurable check-in times and attendance reporting tools for teachers.</p>
 <p><code>Python</code> <code>OpenCV</code> <code>Java</code></p>
 </td></tr>
 <tr><td>
+<img src="https://img.shields.io/badge/3D%20%26%20Team%20Development-253B78?style=for-the-badge" alt="3D and Team Development" />
 <h3>🌐 NEXUS</h3>
 <strong>Graduation Team Project</strong>
 <p>AI life-support interface concept developed in a 10-person team. My role is Unity-based 3D interface development.</p>
 <p><code>Unity</code> <code>3D UI</code> <code>Team development</code></p>
 </td></tr>
 <tr><td>
+<img src="https://img.shields.io/badge/Interactive%20Media-A64D28?style=for-the-badge" alt="Interactive Media" />
 <h3>🎮 LiveForge</h3>
 <strong>Interactive Unity Project</strong>
 <p>Real-time character control, animations, camera effects and viewer-driven events for live-streaming environments.</p>
@@ -78,13 +85,15 @@ From Myanmar to Japan, my journey in technology has been driven by curiosity and
 
 [Explore my full IT portfolio →](https://thurahlaingko.art.blog/)
 
-## Awards
+<a name="awards"></a>
+<p><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:77510B,100:B88625&height=68&text=Awards&fontSize=27&fontColor=FFFFFF&fontAlignY=55" alt="Awards" /></p>
 
-🏅 **Technical Excellence Award · 技術力賞**  
-HAL Osaka — Web Design Competition · October 2025
-
-🏅 **Motivation Award · 意欲賞**  
-HAL Osaka — HAL EVENT WEEK · March 2026
+<div align="center">
+<table width="100%">
+<tr><td align="center"><img src="https://img.shields.io/badge/%E2%98%85%20TECHNICAL%20EXCELLENCE-B88625?style=for-the-badge" alt="Technical Excellence Award" /><h3>🏅 技術力賞</h3><strong>Technical Excellence Award</strong><p>HAL Osaka · Web Design Competition<br />22 October 2025</p></td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/%E2%98%85%20MOTIVATION-B88625?style=for-the-badge" alt="Motivation Award" /><h3>🏅 意欲賞</h3><strong>Motivation Award</strong><p>HAL Osaka · HAL EVENT WEEK<br />10 March 2026</p></td></tr>
+</table>
+</div>
 
 <details>
 <summary><strong>🇯🇵 日本語プロフィール</strong></summary>
@@ -96,7 +105,7 @@ HAL Osaka — HAL EVENT WEEK · March 2026
 ---
 
 <div align="center">
-  <h2>Let's connect.</h2>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D172A,100:087EA4&height=68&text=Let%27s%20connect.&fontSize=27&fontColor=FFFFFF&fontAlignY=55" alt="Let’s connect" />
   <p>Interested in April 2027 graduate opportunities in Japan — software development, systems engineering and infrastructure.</p>
   <p><a href="https://thurahlaingko.art.blog/contact/"><img src="https://img.shields.io/badge/Get%20in%20touch-087EA4?style=for-the-badge" alt="Get in touch" /></a></p>
 </div>
